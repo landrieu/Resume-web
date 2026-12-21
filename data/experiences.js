@@ -22,7 +22,7 @@ var experiences = [{
     name: "ENSEA",
     shortDesc: "Master degree in computer science",
     longDesc: "I studied 2 years at the ENSEA (Ecole Nationale de l'Electronique et ses Applications). This university located near Paris, teaches mainly electronics and computer science. I had the opportunity to work on several projects that helped me to improve my abilities. <br /> <br /> <b>Graduated with a Master degree in computer science</b><br />",
-    logo: "https://www.ensea.fr/sites/all/themes/custom/customer/logo.png",
+    logo: "https://upload.wikimedia.org/wikipedia/en/7/72/Ensea-logo.jpg",
     alt: "Logo ENSEA",
     smallLogo: "",
     color: "#b10044",
@@ -92,7 +92,7 @@ var experiences = [{
             <li><b>M1:</b> Worked on the mobile application, that allows user to consult their consumption and update their plan. Developed with React Native.</li>
             <li><b>FWD:</b> Developed Elite Studio platform from scratch. Integrated a Headless CMS (ContentStack), implemented with NextJS, GraphQL and material UI</li>
         </ul>`,
-    logo: "https://www.groupeonepoint.com/wp-content/uploads/2020/10/logo-onepoint.png",
+    logo: "https://backend.quadient.com/files/default/2022-08/logo-onepoint.png",
     alt: "Logo Onepoint",
     smallLogo: "",
     color: "#ed1a37",
