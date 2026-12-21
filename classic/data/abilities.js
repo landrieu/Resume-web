@@ -48,6 +48,10 @@ var abilities = {
             rate: 4,
             comment: ""
         },{
+            name: "Expo",
+            rate: 4,
+            comment: ""
+        },{
             name: "TypeScript",
             rate: 4.5,
             comment: ""
@@ -59,15 +63,27 @@ var abilities = {
             name: "Zustand",
             rate: 4,
             comment: ""
+        },{
+            name: "Material UI",
+            rate: 4,
+            comment: ""
+        },{
+            name: "Jest",
+            rate: 4,
+            comment: ""
         },
         /*{
             name: "JSON",
             rate: 4.5,
             comment: "Good understanding, I built many REST APIs, exchanging data in JSON format."
         },*/{
-            name: "Canvas",
+            name: "AWS ",    
             rate: 4,
             comment: "I learned Canvas recently. I developed a side project to draw line graphs from scratch."
+        },{
+            name: "Azure (Pipelines, DevOps)",
+            rate: 3.5,
+            comment: "I used Azure DevOps for one of my personal projects, I have a good understanding of the platform."
         },/*{
             name: "MVC Pattern",
             rate: 4.5,
@@ -97,10 +113,6 @@ var abilities = {
             rate: 4.5,
             comment: "I have a strong interest in React JS despite I learned recently how to use it."
         }, {
-            name: "Ember JS",
-            rate: 4,
-            comment: "I developed a website with Ember JS for Option Way."
-        }, {
             name: "Redux",
             rate: 4,
             comment: "I have been using MongoDb on most of my projects. "
@@ -109,12 +121,8 @@ var abilities = {
             rate: 4.5,
             comment: "I have been using MongoDb on most of my projects. "
         }, {
-            name: "MySQL",
-            rate: 2,
-            comment: "I used it for my first projects."
-        }, {
             name: "Go",
-            rate: 3,
+            rate: 2,
             comment: "I recently developed a strong interest in this language. I built two small side projects in Go."
         }, 
         // {
@@ -129,17 +137,8 @@ var abilities = {
         // }, 
         {
             name: "C++",
-            rate: 3,
-            comment: "I coded in C++ during my studies, I also created some basic games in this language."
-        }, 
-        {
-            name: "VBS",
-            rate: 3,
-            comment: "I coded in VBS during one of my internship a long time ago and also during one of the project developed for Esker."
-        }, {
-            name: "UNIX Shell script",
             rate: 2,
-            comment: "Used it to run automated scripts on a remote server."
+            comment: "I coded in C++ during my studies, I also created some basic games in this language."
         }
     ],
     tools: [
